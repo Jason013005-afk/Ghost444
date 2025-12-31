@@ -1,0 +1,56 @@
+
+body {
+  margin: 0;
+  padding: 0;
+  background: #0d0d0d;
+  font-family: 'Share Tech Mono', monospace;
+  color: #00ffcc;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  text-align: center;
+  width: 90%;
+  max-width: 600px;
+}
+
+h1 {
+  font-size: 2.5em;
+}
+
+.subtitle {
+  color: #888;
+  margin-bottom: 20px;
+}
+
+textarea {
+  width: 100%;
+  height: 100px;
+  background: #1a1a1a;
+  color: #00ffcc;
+  border: none;
+  padding: 10px;
+  font-size: 1em;
+  margin-bottom: 10px;
+}
+
+button {
+  padding: 10px 20px;
+  background: #00ffcc;
+  color: #0d0d0d;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+pre {
+  text-align: left;
+  background: #1a1a1a;
+  padding: 10px;
+  height: 150px;
+  overflow-y: auto;
+  color: #00ffcc;
+}
